@@ -1,4 +1,4 @@
-declare module '@lunarr/vlc-player' {
+declare module '@lunarr/Quicktime-player' {
   type ViewProps = import('react-native').ViewProps;
 
   interface Source {
@@ -12,7 +12,7 @@ declare module '@lunarr/vlc-player' {
     duration: number;
   }
 
-  interface VLCPlayerProps extends ViewProps {
+  interface Quicktimeplayerprops extends ViewProps {
     rate?: number;
     seek?: number;
     resume?: boolean;
@@ -56,8 +56,8 @@ declare module '@lunarr/vlc-player' {
     rotation?: number;
   }
 
-  export default class VLCPlayer extends React.Component<VLCPlayerProps> {
-    setNativeProps(nativeProps: Partial<VLCPlayerProps>): void;
+  export default class QUICKTIMEplayer extends React.Component<QUICKTIMEplayerprops> {
+    setNativeProps(nativeProps: Partial<QUICKTIMEPlayerProps>): void;
     seek(timeSec: number): void;
     autoAspectRatio(isAuto: boolean): void;
     changeVideoAspectRatio(ratio: string): void;
