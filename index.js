@@ -85,10 +85,10 @@ Navigation.events().registerAppLaunchedListener(() => {
         options: {
           sideMenu: {
             left: {
-              enabled: false,
+              enabled: true,
             },
             right: {
-              enabled: false,
+              enabled: true,
             },
           },
         },
